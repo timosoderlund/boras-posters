@@ -334,4 +334,11 @@
       <image:loc>https://timosoderlund.github.io/boras-posters/images/boras-poster-sjuharadsbrunnen-stora-torget.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://timosoderlund.github.io/boras-posters/posters/viskaholm-december-sunset.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image>
+      <image:loc>https://timosoderlund.github.io/boras-posters/images/boras-poster-viskaholm-december-sunset.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>
